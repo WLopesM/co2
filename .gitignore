@@ -17,3 +17,8 @@ __pycache__/
 
 # PDFs gerados por gerar_pdf.py (a fonte é o .md)
 *.pdf
+
+# HTML exportado pela extensão de Markdown do VS Code (a fonte é o .md).
+# O gerar_pdf.py daqui NÃO deixa HTML na árvore: ele o escreve num diretório
+# temporário e só o PDF fica. Então todo .html aqui é exportação de editor.
+*.html
